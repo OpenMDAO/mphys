@@ -15,7 +15,7 @@ jobs:
   # This job is called test_docs.
   unit_test_and_docs:
     # Run on Ubuntu
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
 
     steps:
 
